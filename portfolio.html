@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hamza Hamidou — Portfolio</title>
+  <meta name="description" content="Portfolio de Hamza Hamidou — Développement web, mobile et sécurisation" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#06b6d4;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#071026 0%, #07192b 100%);color:#e6eef8;line-height:1.5}
+    .wrap{max-width:1000px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .logo span{font-size:20px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center;margin-top:28px}
+    .card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6);backdrop-filter:blur(6px)}
+    h1{margin:0 0 8px 0;font-size:28px}
+    p.lead{color:var(--muted);margin:0}
+    .photo{width:100%;height:320px;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,#123 0%,#024 100%);display:flex;align-items:center;justify-content:center}
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:600}
+    .projects{margin-top:20px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .project{padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 8px 0;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+    footer{text-align:center;color:var(--muted);margin-top:28px;font-size:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#042029;text-decoration:none;font-weight:700}
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.projects{grid-template-columns:1fr}.photo{height:240px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo"><span>HH</span></div>
+        <div>
+          <div style="font-weight:800">Hamza Hamidou</div>
+          <div class="muted">Développement web • Mobile • Sécurisation</div>
+        </div>
+      </div>
+      <nav aria-label="navigation">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Bonjour — je suis <span style="color:var(--accent)">Hamza</span></h1>
+        <p class="lead">Je suis passionné par l'informatique. Mon objectif : informatiser et révolutionner nos vies quotidiennes.</p>
+        <div style="margin-top:14px">
+          <div class="skills">
+            <div class="skill">Développement Web</div>
+            <div class="skill">Développement Mobile</div>
+            <div class="skill">Sécurisation</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:0 0 8px 0">Projets sélectionnés</h3>
+          <div class="muted">Application mobile : Livraison de repas • Application web : Gestion des concours d'entrée à l'EGEM de Meiganga</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#projects">Voir les projets</a>
+        
+        </div>
+      </div>
+
+      <aside class="photo card" aria-hidden="false">
+        <!-- Remplace assets/photo.jpg par ta vraie photo -->
+        <img src="profil.jpg" alt="Photo de Hamza Hamidou" onerror="this.style.objectFit='contain';this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'800\'><rect width=\'100%\' height=\'100%\' fill=\'%23081a2a\'/><text x=\'50%\' y=\'50%\' fill=\'%2398cfe4\' font-size=\'28\' font-family=\'Arial\' dominant-baseline=\'middle\' text-anchor=\'middle\'>Ta photo ici (assets/photo.jpg)</text></svg>'">
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:22px" class="card">
+      <h2 style="margin-top:0">À propos</h2>
+      <p class="muted">Je suis passionné par informatiser et révolutionner nos vies quotidiennes. J'aime construire des applications utiles (mobile et web) et penser la sécurité dès la conception.</p>
+      <div style="margin-top:12px">
+        <strong>Compétences clés</strong>
+        <ul class="muted">
+          <li>HTML, CSS, JavaScript, frameworks front-end</li>
+          <li>Développement mobile (Flutter)</li>
+          <li>Principes de sécurité applicative (authentification, chiffrement basique)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" style="margin-top:20px">
+      <h2 style="margin:0 0 10px 0">Projets</h2>
+      <div class="projects">
+        <article class="project card">
+          <h3>Application mobile — Livraison de repas</h3>
+          <p class="muted">Application mobile conçue pour gérer commandes, livreurs et suivi en temps réel.</p>
+        </article>
+
+        <article class="project card">
+          <h3>Application web — Gestion des concours (EGEM Meiganga)   <a href="https://concours.egem-ndere.com" target="_blank">Voir le site</a></h3>
+          <p class="muted">Plateforme web pour l'inscription, la gestion des sessions et la publication des résultats. </p>
+        </article>
+
+        <article class="project card">
+          <h3>Autres mini-projets & idées</h3>
+          <p class="muted">Projets d'automatisation, et prototypes pour améliorer la vie quotidienne.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:20px" class="card">
+      <h2 style="margin-top:0">Contact</h2>
+      <p class="muted">Tu peux me contacter par email :</p>
+      <a href="mailto:hamza19.hamidou68@gmail.com?subject=Contact depuis ton portfolio&body=Bonjour Hamza,%0A%0AJe vous contacte concernant..." class="btn">
+  Envoyer un email
+</a>
+      </section>
+
+    <footer>
+      © <strong>Hamza Hamidou</strong> — Développement web • Mobile • Sécurisation
+    </footer>
+  <script>
+  </script>
+</body>
+</html>
